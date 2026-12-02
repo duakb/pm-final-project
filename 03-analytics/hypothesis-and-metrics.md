@@ -39,8 +39,8 @@
 ## Success metrics
 
 | Metric | Type | Target | Why it matters |
-|Route disruption rate - crashes or route/stop-list unavailability per 100 driver routes|North-star|Reduce versus baseline
+|**Route disruption rate** - crashes or route/stop-list unavailability per 100 driver routes|**North-star**|Reduce versus baseline
 ; set a numeric target after measuring current rates|Directly measures the problem: disruptions that interrupt access to the route or remaining stops.|
-|Crash-free, route-available sessions|| _Leading indicator_ | | Increase versus baseline
+|Crash-free, route-available sessions|| **_Leading indicator_** | | Increase versus baseline
 , including on long routes and in low-connectivity conditions| Shows whether reliability is improving before the overall disruption rate shifts.|
 |Successful route completion rate || _Guardrail_ | | No decline versus baseline |Ensures reliability changes don’t inadvertently reduce completed routes. |
