@@ -20,7 +20,7 @@
 - **Did it underweight something your M3 cohort/funnel data strongly supports?:** yes, because Workflow progress visibility does not enable route recovery or in-app completion after a disruption.
 
 ## Generate your interactive roadmap
-- **My “Now” lane (this sprint), the 2 to 3 quick wins I’ll build first:** none
+- **My “Now” lane (this sprint), the 2 to 3 quick wins I’ll build first:**  B6 Driver Alert Notifications,
 - **What I cut, and the “no” I’m protecting the scope from:** B2 · Smart Daily Report Auto-Fill, cut to protect scope
 B4 · Mobile-First Coordinator Dashboard, cut to protect scope
 B8 · Fleet Analytics Manager View, cut to protect scope
@@ -31,6 +31,24 @@ B8 · Fleet Analytics Manager View, cut to protect scope
 ## High-level product roadmap
 
 _Future direction, key milestones, and phased execution over time._
+## Roadmap
+### NOW, Pilot (4 weeks, 3 accounts)
+- **B6 Driver Alert Notifications**, _rationale_
+
+### NEXT, GA Release (weeks 5-8)
+- **B4 Mobile-First Coordinator Dashboard**, _rationale_
+
+### LATER, backlog
+- **B1 One-Click Compliance Checklist**, _rationale_
+- **B3 Shift Handoff Wizard**, _rationale_
+- **B5 Step Progress Indicator**, _rationale_
+- **B7 Contextual AI ETA Display**, _rationale_
+- **B9 Compliance Audit Trail Export**, _rationale_
+- **B10 In-App Coordinator Training**, _rationale_
+
+### ✂ Cut List
+- **B2 Smart Daily Report Auto-Fill**, _rationale_
+- **B8 Fleet Analytics Manager View**, _rationale_
 
 _____
 
