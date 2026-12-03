@@ -11,7 +11,7 @@
 - **Vision:** To eliminate route-change uncertainty for frontline drivers by making confirmed updates timely, clear, and actionable in RouteLogic.
 - **Press release:** Today, RouteLogic launched Driver Alert Notifications, helping delivery drivers know when dispatch changes their assigned route. Drivers receive a clear alert and can open the latest route in the app, reducing dependence on calls and group messages to learn about reassignment.
 
-For drivers with limited connectivity, the app presents the pending update when they reconnect. Notifications improve awareness of route changes; they do not restore stops lost in a crash or make routes available offline
+For drivers with limited connectivity, the app presents the pending update when they reconnect. Notifications improve awareness of route changes; they do not restore stops lost in a crash or make routes available offline.
 - **Success metric:** Crash-free, route-available sessions: increase the share of driver sessions that remain crash-free and have the stop list available. This is the initiative-level metric; B6 alone may not move it, so it should be evaluated alongside route-reliability work. B6 pilot indicator: percentage of confirmed route changes for connected drivers that generate an alert within 60 seconds.
 - **Guardrail:** Successful route completion rate: must not decline versus baseline during the pilot.
 
@@ -82,6 +82,6 @@ For drivers with limited connectivity, the app presents the pending update when 
 - **The "Now" feature I'm scoping (name + one-line core description):** _(not filled in)_
 - **My finalized Must-Haves (after overriding the AI):** _(not filled in)_
 - **What I demoted from Must → Should/Won't, and why:** _(not filled in)_
-- **One thing my PRD makes explicit that a vague brief would have missed:** _(not filled in)_
+- **One thing my PRD makes explicit that a vague brief would have missed:** _(not filled_in)_
 - **Where the prototype revealed a gap in my PRD logic (what I updated):** _(not filled in)_
-- **My shareable prototype URL:** _(not filled in)_
+- **My shareable prototype URL:** [routelogic_b6_driver_alerts_prototype.html](https://duakb.github.io/pm-final-project/04-roadmap/routelogic_b6_driver_alerts_prototype.html)
