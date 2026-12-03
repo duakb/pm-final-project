@@ -24,7 +24,7 @@
 - **What I cut, and the “no” I’m protecting the scope from:** B2 · Smart Daily Report Auto-Fill, cut to protect scope
 B4 · Mobile-First Coordinator Dashboard, cut to protect scope
 B8 · Fleet Analytics Manager View, cut to protect scope
-- **Prototype/roadmap screenshot link (paste into your deliverables):** file:///Users/duygu.akbel/Downloads/routelogic_velocity_roadmap.html
+- **Prototype/roadmap screenshot link (paste into your deliverables):** file:routelogic_velocity_roadmap.html
 <img width="818" height="1017" alt="image" src="https://github.com/user-attachments/assets/54bd0ad1-9563-4305-91e3-f618c92c69c8" />
 
 
