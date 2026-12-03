@@ -62,4 +62,4 @@ _____
 
 _A visual or interactive model of your proposed solution._
 
-_[screenshot or link to your prototype]_
+[View the B6 Driver Alert Notifications prototype](routelogic_b6_driver_alerts_prototype.html)
