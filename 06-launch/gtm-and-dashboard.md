@@ -55,3 +55,28 @@ _____
 |---|---|---|---|
 | _____ | _____ | _____ | _____ |
 | _____ | _____ | _____ | _____ |
+
+KPI
+Baseline
+Target
+Measurement window
+Timely route-change alert rate
+ — eligible confirmed changes for connected drivers with an alert surfaced within 60 seconds
+Establish before pilot; not provided in research
+≥95%
+ of eligible changes
+Four-week pilot; review weekly
+In-app route-update rate
+ — eligible confirmed changes opened in RouteLogic
+Establish before pilot; not provided in research
+Increase by ≥10 percentage points
+ vs. baseline 
+(proposed; confirm before launch)
+Four-week pilot; compare with baseline
+Successful route completion rate
+ — routes completed successfully ÷ routes started
+Establish before pilot; not provided in research
+No decline
+ vs. baseline
+Monitor throughout the four-week pilot
+
