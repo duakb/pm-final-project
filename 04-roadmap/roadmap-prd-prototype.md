@@ -8,7 +8,7 @@
 ## Your strategic anchors
 - **Persona (M2), who are you solving for?:** Delivery driver completing a high volume of stops in time-pressured, sometimåes low-connectivity conditions.
 - **Primary success metric (M3), your leading indicator:** Crash-free, route-available sessions
-- **Moment of misery (M2), the specific friction blocking the goal:** The app crashed mid-route and lost my remaining stops. I had to call the office to read them to me off a screen. Twenty minutes gone
+- **Moment of misery (M2), the specific friction blocking the goal:** The app crashed mid-route and lost my remaining stops. I had to call the office to read them to me off a screen. Twenty minutes go[...]
 - **Guardrail metric (M3), what must not drop or break:** Successful route completion rate must not decline.
 
 ## Scan the backlog & set a human baseline
@@ -16,7 +16,7 @@
 
 ## Audit, override & decide
 - **Where did you override the AI? (feature + old vs. new score + why):** B3,B4,B6 because I believe they are creating value when it comes to keeping the driver in the app.
-- **Did the AI over-value a Sales/Eng request your M2 interviews don’t support?:** None of these features directly prevents route crashes or makes stops available offline, so none earns a high score against the stated primary metric.
+- **Did the AI over-value a Sales/Eng request your M2 interviews don’t support?:** None of these features directly prevents route crashes or makes stops available offline, so none earns a high score[...]
 - **Did it underweight something your M3 cohort/funnel data strongly supports?:** yes, because Workflow progress visibility does not enable route recovery or in-app completion after a disruption.
 
 ## Generate your interactive roadmap
@@ -24,8 +24,8 @@
 - **What I cut, and the “no” I’m protecting the scope from:** B2 · Smart Daily Report Auto-Fill, cut to protect scope
 B4 · Mobile-First Coordinator Dashboard, cut to protect scope
 B8 · Fleet Analytics Manager View, cut to protect scope
-- **Prototype/roadmap screenshot link (paste into your deliverables):** file:routelogic_velocity_roadmap.html
-<img width="818" height="1017" alt="image" src="https://github.com/user-attachments/assets/54bd0ad1-9563-4305-91e3-f618c92c69c8" />
+- **Prototype/roadmap screenshot link (paste into your deliverables):** [routelogic_velocity_roadmap.html](routelogic_velocity_roadmap.html)
+<img width="818" height="1017" alt="image" src="https://github.com/user-attachments/assets/54bd0ad1-9563-4305-91e3-f618cypa9ce8" />
 
 
 ## High-level product roadmap
